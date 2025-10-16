@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Future Impact - KI nutzbar machen</title>
+    <meta
+      name="description"
+      content="Future Impact unterst&uuml;tzt mittelst&auml;ndische Unternehmen dabei, KI ganzheitlich, wirksam und messbar einzusetzen - von Readiness-Check &uuml;ber Strategie bis Umsetzung."
+    />
+    <meta property="og:title" content="Future Impact - KI nutzbar machen" />
+    <meta
+      property="og:description"
+      content="AI-Consulting-Boutique aus Leipzig: Wir machen Ihr Unternehmen KI-fit - strategisch, organisatorisch, kulturell."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.future-impact.org" />
+    <meta property="og:locale" content="de_DE" />
+    <style>
+      :root {
+        color-scheme: light;
+        --color-bg: #f7fbfd;
+        --color-surface: #ffffff;
+        --color-primary: #0c5468;
+        --color-primary-dark: #073d4b;
+        --color-accent: #3b8b7a;
+        --color-muted: #7a8a91;
+        --color-text: #0f1a20;
+        --color-border: rgba(12, 84, 104, 0.12);
+        --color-highlight: #e2ede7;
+        --shadow-soft: 0 10px 30px rgba(7, 61, 75, 0.08);
+        --shadow-hover: 0 18px 36px rgba(7, 61, 75, 0.14);
+        --font-base: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+        --max-width: 1120px;
+        --transition: 220ms ease;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: var(--font-base);
+        background: var(--color-bg);
+        color: var(--color-text);
+        line-height: 1.6;
+        font-size: 1rem;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      img {
+        max-width: 100%;
+        display: block;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      a:focus {
+        outline: 3px solid var(--color-accent);
+        outline-offset: 4px;
+      }
+
+      .skip-link {
+        position: absolute;
+        top: -40px;
+        left: 1rem;
+        background: var(--color-primary);
+        color: #fff;
+        padding: 0.5rem 1rem;
+        border-radius: 999px;
+        transition: top var(--transition);
+        z-index: 1000;
+      }
+
+      .skip-link:focus {
+        top: 1rem;
+      }
+
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 900;
+        background: rgba(247, 251, 253, 0.9);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--color-border);
+      }
+
+      .nav {
+        max-width: var(--max-width);
+        margin: 0 auto;
+        padding: 0.75rem 1.25rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .brand {
+        font-weight: 700;
+        font-size: 1.1rem;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: var(--color-primary-dark);
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+      }
+
+      .brand::after {
+        content: "";
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--color-accent);
+        display: inline-block;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 1rem;
+        align-items: flex-start;
+        flex-direction: column;
+        background: rgba(247, 251, 253, 0.96);
+        padding: 1rem;
+        border-radius: 1rem;
+        box-shadow: var(--shadow-soft);
+      }
+
+      .nav-links a {
+        font-size: 0.95rem;
+        color: var(--color-muted);
+        padding: 0.5rem 0.75rem;
+        border-radius: 999px;
+        transition: color var(--transition), background-color var(--transition);
+      }
+
+      .nav-links a:hover,
+      .nav-links a:focus-visible {
+        color: var(--color-primary);
+        background: rgba(59, 139, 122, 0.1);
+      }
+
+      .nav-toggle {
+        background: transparent;
+        border: none;
+        color: var(--color-primary);
+        font-size: 1.5rem;
+        display: block;
+      }
+
+      @media (min-width: 980px) {
+        .nav-toggle {
+          display: none;
+        }
+      }
+
+      .nav-links[data-open="false"] {
+        display: none;
+      }
+
+      @media (min-width: 980px) {
+        .nav-links {
+          display: flex !important;
+          position: static;
+          flex-direction: row;
+          align-items: center;
+          background: transparent;
+          padding: 0;
+          box-shadow: none;
+        }
+      }
+
+      main {
+        padding-bottom: 4rem;
+      }
+
+      section {
+        padding: 4rem 1.25rem;
+      }
+
+      .section-inner {
+        max-width: var(--max-width);
+        margin: 0 auto;
+      }
+
+      h1,
+      h2,
+      h3 {
+        line-height: 1.2;
+        color: var(--color-primary-dark);
+        margin: 0 0 1rem;
+        font-weight: 700;
+      }
+
+      h1 {
+        font-size: clamp(2.2rem, 6vw, 3.5rem);
+        margin-bottom: 1.5rem;
+      }
+
+      h2 {
+        font-size: clamp(1.8rem, 3vw, 2.4rem);
+      }
+
+      h3 {
+        font-size: 1.25rem;
+        color: var(--color-primary);
+      }
+
+      p {
+        margin: 0 0 1rem;
+      }
+
+      .hero {
+        background: linear-gradient(135deg, rgba(12, 84, 104, 0.12), rgba(59, 139, 122, 0.08));
+        padding-top: 6rem;
+        padding-bottom: 5rem;
+      }
+
+      .hero-content {
+        display: grid;
+        gap: 2rem;
+      }
+
+      .hero-lead {
+        font-size: 1.2rem;
+        color: var(--color-muted);
+        max-width: 640px;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        align-items: flex-start;
+      }
+
+      @media (min-width: 620px) {
+        .hero-actions {
+          flex-direction: row;
+        }
+      }
+
+      .btn {
+        background: var(--color-primary);
+        color: #fff;
+        border: none;
+        border-radius: 999px;
+        padding: 0.85rem 1.6rem;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        box-shadow: var(--shadow-soft);
+        transition: transform var(--transition), box-shadow var(--transition);
+      }
+
+      .btn:hover,
+      .btn:focus-visible {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-hover);
+      }
+
+      .btn-outline {
+        background: transparent;
+        color: var(--color-primary);
+        border: 1px solid var(--color-primary);
+      }
+
+      .stats {
+        display: grid;
+        gap: 1rem;
+        margin-top: 3.5rem;
+      }
+
+      @media (min-width: 720px) {
+        .stats {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+      }
+
+      .stat-card {
+        background: var(--color-surface);
+        padding: 1.5rem;
+        border-radius: 1rem;
+        box-shadow: var(--shadow-soft);
+        border: 1px solid rgba(12, 84, 104, 0.06);
+        text-align: left;
+      }
+
+      .stat-number {
+        font-size: clamp(2rem, 5vw, 2.6rem);
+        font-weight: 700;
+        color: var(--color-primary);
+        margin-bottom: 0.4rem;
+      }
+
+      .section-label {
+        font-size: 0.85rem;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--color-muted);
+        margin-bottom: 0.75rem;
+      }
+
+      .cards {
+        display: grid;
+        gap: 1.5rem;
+        margin-top: 2.5rem;
+      }
+
+      @media (min-width: 960px) {
+        .cards {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+      }
+
+      .card {
+        background: var(--color-surface);
+        border-radius: 1rem;
+        padding: 1.8rem;
+        border: 1px solid var(--color-border);
+        box-shadow: var(--shadow-soft);
+        transition: transform var(--transition), box-shadow var(--transition);
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .card:hover,
+      .card:focus-within {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-hover);
+      }
+
+      .card strong {
+        color: var(--color-primary-dark);
+      }
+
+      .card ul {
+        margin: 0;
+        padding-left: 1.1rem;
+        color: var(--color-muted);
+      }
+
+      .steps {
+        display: grid;
+        gap: 1.5rem;
+        margin-top: 2rem;
+      }
+
+      @media (min-width: 720px) {
+        .steps {
+          grid-template-columns: repeat(5, minmax(0, 1fr));
+        }
+      }
+
+      .step {
+        background: var(--color-highlight);
+        border-radius: 1rem;
+        padding: 1.4rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.6rem;
+      }
+
+      .step span {
+        font-weight: 700;
+        color: var(--color-primary);
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        font-size: 0.75rem;
+      }
+
+      .results-list {
+        display: grid;
+        gap: 1rem;
+        margin-top: 2rem;
+      }
+
+      @media (min-width: 720px) {
+        .results-list {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      .results-list li {
+        list-style: none;
+        background: var(--color-surface);
+        border-radius: 0.9rem;
+        padding: 1.1rem 1.3rem;
+        border: 1px solid var(--color-border);
+        box-shadow: var(--shadow-soft);
+      }
+
+      .about-grid {
+        display: grid;
+        gap: 2rem;
+        align-items: start;
+        margin-top: 2rem;
+      }
+
+      @media (min-width: 880px) {
+        .about-grid {
+          grid-template-columns: 1.4fr 1fr;
+        }
+      }
+
+      .about-highlight {
+        background: var(--color-surface);
+        border-radius: 1.1rem;
+        padding: 2rem;
+        box-shadow: var(--shadow-soft);
+        border: 1px solid var(--color-border);
+      }
+
+      .about-highlight ul {
+        margin: 0;
+        padding-left: 1.1rem;
+      }
+
+      details {
+        background: var(--color-surface);
+        border-radius: 0.9rem;
+        border: 1px solid var(--color-border);
+        box-shadow: var(--shadow-soft);
+        padding: 1.2rem 1.4rem;
+        transition: box-shadow var(--transition);
+      }
+
+      details + details {
+        margin-top: 1rem;
+      }
+
+      details[open] {
+        box-shadow: var(--shadow-hover);
+      }
+
+      summary {
+        list-style: none;
+        cursor: pointer;
+        font-weight: 600;
+        color: var(--color-primary-dark);
+      }
+
+      summary::-webkit-details-marker {
+        display: none;
+      }
+
+      .contact {
+        background: linear-gradient(160deg, rgba(12, 84, 104, 0.1), rgba(59, 139, 122, 0.16));
+        padding-bottom: 5rem;
+      }
+
+      .contact-grid {
+        display: grid;
+        gap: 2rem;
+        margin-top: 2rem;
+      }
+
+      @media (min-width: 880px) {
+        .contact-grid {
+          grid-template-columns: 1fr 1.2fr;
+        }
+      }
+
+      .contact-card,
+      form {
+        background: var(--color-surface);
+        border-radius: 1.2rem;
+        padding: 2rem;
+        box-shadow: var(--shadow-soft);
+        border: 1px solid rgba(12, 84, 104, 0.08);
+      }
+
+      form {
+        display: grid;
+        gap: 1rem;
+      }
+
+      label {
+        font-weight: 600;
+        margin-bottom: 0.35rem;
+        display: inline-block;
+      }
+
+      input,
+      textarea {
+        width: 100%;
+        padding: 0.85rem 1rem;
+        border: 1px solid rgba(12, 84, 104, 0.2);
+        border-radius: 0.75rem;
+        font: inherit;
+        background: #fff;
+        transition: border-color var(--transition), box-shadow var(--transition);
+      }
+
+      input:focus,
+      textarea:focus {
+        border-color: var(--color-primary);
+        box-shadow: 0 0 0 4px rgba(59, 139, 122, 0.18);
+        outline: none;
+      }
+
+      textarea {
+        min-height: 140px;
+        resize: vertical;
+      }
+
+      .honeypot {
+        position: absolute;
+        left: -9999px;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+      }
+
+      .form-feedback {
+        font-size: 0.95rem;
+        font-weight: 600;
+      }
+
+      .form-feedback[data-state="error"] {
+        color: #a0352a;
+      }
+
+      .form-feedback[data-state="success"] {
+        color: var(--color-accent);
+      }
+
+      .contact-links {
+        display: grid;
+        gap: 0.75rem;
+        margin-top: 1.5rem;
+      }
+
+      .contact-links a {
+        color: var(--color-primary-dark);
+        font-weight: 600;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .contact-links a::after {
+        content: "->";
+        transition: transform var(--transition);
+        font-size: 0.9rem;
+      }
+
+      .contact-links a:hover::after,
+      .contact-links a:focus-visible::after {
+        transform: translateX(4px);
+      }
+
+      footer {
+        background: var(--color-primary-dark);
+        color: rgba(255, 255, 255, 0.8);
+        padding: 2.5rem 1.25rem;
+      }
+
+      .footer-inner {
+        max-width: var(--max-width);
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+
+      .footer-links {
+        display: flex;
+        gap: 1.5rem;
+        flex-wrap: wrap;
+      }
+
+      .footer-links a {
+        color: rgba(255, 255, 255, 0.85);
+        font-weight: 600;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        .btn,
+        .card,
+        details,
+        .contact-links a::after {
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+    <header>
+      <div class="nav">
+        <a class="brand" href="#hero" aria-label="Future Impact Start">
+          Future Impact
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">&#9776;</button>
+        <nav id="primary-navigation" class="nav-links" data-open="false" aria-label="Hauptnavigation">
+          <a href="#why-ai">Warum KI</a>
+          <a href="#angebote">Angebote</a>
+          <a href="#prozess">Arbeitsweise</a>
+          <a href="#ergebnisse">Ergebnisse</a>
+          <a href="#ansatz">Systemischer Ansatz</a>
+          <a href="#ueber">&Uuml;ber uns</a>
+          <a href="#faq">FAQs</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero" id="hero" data-animate>
+        <div class="section-inner hero-content">
+          <div>
+            <div class="section-label">AI-Consulting Boutique</div>
+            <h1>KI nutzbar machen - ganzheitlich, wirksam, messbar.</h1>
+            <p class="hero-lead">
+              Von Readiness-Check &uuml;ber Strategie und Potenzialanalysen bis zur Umsetzung Ihrer KI-Projekte - mit Fokus auf Organisation, Menschen und Ergebnisse. Wir begleiten Sie als
+              Sparringspartner auf C-Level, systemisch, pragmatisch und mit Blick auf Ihre GuV.
+            </p>
+            <div class="hero-actions">
+              <a class="btn" href="#kontakt">Gespr&auml;ch vereinbaren</a>
+              <a class="btn btn-outline" href="#angebote">AI-Readiness-Check starten</a>
+            </div>
+          </div>
+          <div class="stats">
+            <article class="stat-card" data-animate>
+              <div class="stat-number" data-counter="25" data-suffix="+">0</div>
+              <p>Jahre Erfahrung in Organisation, Prozessmanagement &amp; Transformation.</p>
+            </article>
+            <article class="stat-card" data-animate>
+              <div class="stat-number" data-counter="5">0</div>
+              <p>Schl&uuml;sselbranchen: Verwaltung, Maschinenbau, Bau, Logistik, Gesundheitswesen.</p>
+            </article>
+            <article class="stat-card" data-animate>
+              <div class="stat-number" data-counter="180" data-suffix="%">0</div>
+              <p>Steigerung der KPI-Wirksamkeit in Projekten durch klare Roadmaps &amp; Change.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="why-ai" data-animate>
+        <div class="section-inner">
+          <div class="section-label">Warum jetzt</div>
+          <h2>AI ist die n&auml;chste Stufe der industriellen Revolution.</h2>
+          <p>
+            Der Mittelstand steht vor einer doppelten Herausforderung: KI er&ouml;ffnet enorme Effizienz- und Qualit&auml;tsgewinne - gleichzeitig erzeugt sie neue Anforderungen an Organisation,
+            Daten, Governance und Kultur. Wer jetzt handelt, schafft belastbare Vorteile in Produktivit&auml;t, Kundenerlebnis und Innovationsgeschwindigkeit.
+          </p>
+          <p>
+            Future Impact hilft, diese Transformation wirksam zu gestalten: Wir bauen Widerst&auml;nde ab, machen Potenziale sichtbar und stellen sicher, dass Ergebnisse in KPIs und GuV messbar
+            werden.
+          </p>
+        </div>
+      </section>
+      <section id="angebote" data-animate>
+        <div class="section-inner">
+          <div class="section-label">Angebote</div>
+          <h2>Was Sie bekommen: Klarheit, Umsetzungskraft und sichtbare Ergebnisse.</h2>
+          <p>
+            Wir verbinden Strategie, Organisation und Kultur - systemisch gedacht, pragmatisch umgesetzt. Entscheidend ist die Wirkung in Ihren Ergebnissen, nicht die Anzahl der Slides.
+          </p>
+          <div class="cards">
+            <article class="card">
+              <h3>AI-Readiness-Check &amp; Diagnostik</h3>
+              <p>
+                Transparenter Reifegrad in Organisation, Prozessen, Daten, Kompetenzen und Governance. Kurzreport mit Heatmap, priorisierten Handlungsfeldern und Quick Wins - bereit zur
+                Umsetzung.
+              </p>
+              <ul>
+                <li>Standardisierte Interviews und Workshops</li>
+                <li>Heatmap und Gap-Analyse</li>
+                <li>Quick-Win-Plan mit Verantwortlichkeiten</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Potenzialanalysen</h3>
+              <p>
+                Wir identifizieren konkrete Use Cases f&uuml;r Effizienz, Qualit&auml;t, Risiko und neue Services. Business Cases mit Value-Hypothesen, TCO/Nutzen sowie einem priorisierten Fahrplan.
+              </p>
+              <ul>
+                <li>Use-Case-Portfolio inklusive Machbarkeit</li>
+                <li>Business-Case-Kalkulation und KPIs</li>
+                <li>Executive Briefing zur Entscheidung</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>AI-Strategie &amp; Zielbild</h3>
+              <p>
+                Wir machen Ihre Unternehmensstrategie KI-fit: Vision, Leitplanken, Rollen und Skills, Datenstrategie sowie Governance. Roadmap f&uuml;r 90/180/365 Tage plus KPI-Set.
+              </p>
+              <ul>
+                <li>Strategy Canvas und Zielbild</li>
+                <li>Governance und Rollenmodell</li>
+                <li>Roadmap mit Ma&szlig;nahmen und Kennzahlen</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Umsetzung &amp; KI-Projekte</h3>
+              <p>
+                Von Proof of Concept &uuml;ber Pilot bis zum Rollout: Wir begleiten Umsetzung, Change, Schulungen und Wirksamkeitsmessung - mit klaren Verantwortlichkeiten und kontrollierten Risiken.
+              </p>
+              <ul>
+                <li>Pilotierung und Skalierung</li>
+                <li>Change-Kommunikation und Enablement</li>
+                <li>Wirksamkeitsmessung via KPIs/GuV</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Change- &amp; Transformationsbegleitung</h3>
+              <p>
+                Wir sichern die Mitnahme Ihrer Teams, bauen Widerst&auml;nde ab und verankern neue Arbeitsweisen - mit Workshops, Coaching, Kommunikation und Ritualen.
+              </p>
+              <ul>
+                <li>Systemische Interventionen und Coaching</li>
+                <li>Rollen- und Skill-Aufbau</li>
+                <li>Kommunikations- und Beteiligungskonzepte</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="prozess" data-animate>
+        <div class="section-inner">
+          <div class="section-label">Arbeitsweise</div>
+          <h2>So l&auml;uft die Zusammenarbeit - strukturiert, partizipativ, wirkungsorientiert.</h2>
+          <p>
+            Wir arbeiten klassisch wie agil, in Pr&auml;senz und remote, immer im Co-Creation-Modus mit Ihren Schl&uuml;sselpersonen. Entscheidungen bleiben transparent, Verantwortung klar.
+          </p>
+          <div class="steps">
+            <div class="step">
+              <span>01</span>
+              <strong>Discovery</strong>
+              <p>Verstehen von Kontext, Zielen und Stakeholdern. Gemeinsame Priorisierung der Handlungsfelder.</p>
+            </div>
+            <div class="step">
+              <span>02</span>
+              <strong>Readiness</strong>
+              <p>Reifegrad erfassen, Governance definieren, Quick Wins planen. Ergebnisse in einem Entscheidungsbriefing.</p>
+            </div>
+            <div class="step">
+              <span>03</span>
+              <strong>Potenziale</strong>
+              <p>Use Cases identifizieren, Business Cases erstellen, Portfolio priorisieren und Roadmap abstimmen.</p>
+            </div>
+            <div class="step">
+              <span>04</span>
+              <strong>Pilot</strong>
+              <p>Proof of Concepts und Piloten mit Change-Begleitung, Training und KPI-Tracking durchf&uuml;hren.</p>
+            </div>
+            <div class="step">
+              <span>05</span>
+              <strong>Rollout und Verankerung</strong>
+              <p>Skalierung, Wirksamkeitsnachweise, Transfer in Linienorganisation, Ritualisierung neuer Arbeitsweisen.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="ergebnisse" data-animate>
+        <div class="section-inner">
+          <div class="section-label">Ergebnisse</div>
+          <h2>Case- und Ergebnis-Snippets - anonymisiert, aber nachweisbar.</h2>
+          <ul class="results-list">
+            <li>Globales Rollenmodell als Basis f&uuml;r Grading und Skill-Aufbau in einem Maschinenbaukonzern.</li>
+            <li>Roadmap und Change-Team-Begleitung f&uuml;r ein KI-Portfolio in der &ouml;ffentlichen Verwaltung.</li>
+            <li>Selbstorganisierte Fertigung in Produktionslinien eingef&uuml;hrt, inklusive KPI-Tracking.</li>
+            <li>HR-IT-Strategie und Prozessoptimierung mit BPMN und klaren Verantwortlichkeiten.</li>
+            <li>360-Grad-Feedback und Kulturprogramm f&uuml;r ein internationales Gesundheitsunternehmen.</li>
+            <li>AI-Readiness-Check inklusive Heatmap und Quick-Win-Plan f&uuml;r einen Logistikdienstleister.</li>
+          </ul>
+        </div>
+      </section>
+      <section id="ansatz" data-animate>
+        <div class="section-inner">
+          <div class="section-label">Systemischer Ansatz</div>
+          <h2>Warum systemisches Arbeiten Transformationen wirksam macht.</h2>
+          <p>
+            Transformationen gelingen, wenn Muster verstanden, Kontexte gestaltet und Interventionen gezielt gesetzt werden. Wir betrachten Organisation, Prozesse, Kultur und F&uuml;hrung als
+            vernetztes System und &uuml;bersetzen Erkenntnisse in konkrete Schritte.
+          </p>
+          <p>
+            Unser Ansatz ist transformational und coachend: Wir inspirieren, bef&auml;higen und entwickeln Ihre Mitarbeitenden, damit Wirkung bleibt. Outcome over Output - mit klaren KPIs,
+            Verantwortlichkeiten und Feedback-Loops.
+          </p>
+        </div>
+      </section>
+      <section id="ueber" data-animate>
+        <div class="section-inner">
+          <div class="section-label">&Uuml;ber Future Impact</div>
+          <h2>Tilo H&ouml;de - Gesch&auml;ftsf&uuml;hrer und Sparringspartner auf Augenh&ouml;he.</h2>
+          <div class="about-grid">
+            <div>
+              <p>
+                Future Impact ist die AI-Consulting-Boutique aus Leipzig. Wir vereinen 25 Jahre Erfahrung in Organisation, HR, Prozessmanagement und Transformation. Tilo H&ouml;de arbeitet als
+                Gesch&auml;ftsf&uuml;hrer und Senior Consultant, war Director HR, Senior Consultant Organizational und HR Development sowie Business Process Consultant.
+              </p>
+              <p>
+                Branchenexpertise: Maschinen- und Anlagenbau (international), Logistik (EMEA/Asien/Amerika), Gesundheitswesen, &ouml;ffentlicher Sektor sowie Luft- und Raumfahrt. Sprachen:
+                Deutsch (Muttersprache), Englisch (verhandlungssicher).
+              </p>
+              <p>
+                Themenfelder: BPMN-Prozessmanagement, Digitalisierungsprojekte (Anforderungsdesign, Workflows), HR-Strategie, Kompetenzmodelle, Verg&uuml;tung, Change- und Kulturentwicklung,
+                360-Grad-Feedback, Teamentwicklung.
+              </p>
+            </div>
+            <aside class="about-highlight">
+              <h3>F&uuml;hrungsstil und Haltung</h3>
+              <ul>
+                <li>C-Level-Sparring mit klaren Entscheidungen und Priorit&auml;ten.</li>
+                <li>Pragmatisch und partizipativ - Co-Creation mit Ihren Schl&uuml;sselpersonen.</li>
+                <li>Systemischer Blick auf Organisation, Menschen, Technologie.</li>
+                <li>Wirksamkeit im Fokus: sichtbare Effekte in KPIs und GuV.</li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+      <section id="faq" data-animate>
+        <div class="section-inner">
+          <div class="section-label">FAQs</div>
+          <h2>Antworten auf die wichtigsten Fragen.</h2>
+          <details>
+            <summary>Wie messen wir Wirksamkeit?</summary>
+            <p>
+              Wir definieren zu Beginn gew&uuml;nschte Outcomes und KPIs. Jedes Projekt erh&auml;lt klare Messpunkte - von Produktivit&auml;t und Qualit&auml;t &uuml;ber Zufriedenheit bis zur GuV. Wir tracken entlang der
+              Roadmap und passen Ma&szlig;nahmen an.
+            </p>
+          </details>
+          <details>
+            <summary>Wie gehen wir mit Widerst&auml;nden um?</summary>
+            <p>
+              Wir arbeiten mit systemischen Diagnose-Tools, Stakeholder-Mapping und gezielten Interventionen. Kommunikation, Coaching und Co-Creation sorgen daf&uuml;r, dass Menschen mitgenommen werden.
+            </p>
+          </details>
+          <details>
+            <summary>Brauchen wir bereits eine Daten- oder IT-Infrastruktur?</summary>
+            <p>
+              Eine erste Struktur hilft, ist aber keine Voraussetzung. Der Readiness-Check zeigt auf, welche Daten, Plattformen und Governance erforderlich sind - inklusive priorisierter Schritte.
+            </p>
+          </details>
+          <details>
+            <summary>Wie schnell sehen wir Ergebnisse?</summary>
+            <p>
+              Quick Wins werden bereits in den ersten 60 bis 90 Tagen umgesetzt. Parallel entwickeln wir mittel- und langfristige Ma&szlig;nahmen, die nachhaltig wirken und skaliert werden k&ouml;nnen.
+            </p>
+          </details>
+          <details>
+            <summary>Arbeiten Sie remote oder vor Ort?</summary>
+            <p>
+              Wir sind flexibel: Workshops, Sparring und Umsetzung finden je nach Bedarf in Pr&auml;senz oder remote statt. Entscheidend ist das Ergebnis, nicht der Ort.
+            </p>
+          </details>
+          <details>
+            <summary>Wie l&auml;uft die Zusammenarbeit mit dem F&uuml;hrungsteam?</summary>
+            <p>
+              Wir arbeiten eng mit Vorstand, Gesch&auml;ftsleitung und Bereichsleitung. Entscheidungen werden transparent vorbereitet, Verantwortlichkeiten klar benannt und regelm&auml;&szlig;ig &uuml;berpr&uuml;ft.
+            </p>
+          </details>
+          <details>
+            <summary>Welche Branchen profitieren besonders?</summary>
+            <p>
+              Neben &ouml;ffentlicher Verwaltung, Maschinen- und Anlagenbau, Bauwirtschaft, Logistik und Gesundheitswesen unterst&uuml;tzen wir auch Luft- und Raumfahrt sowie angrenzende Industrien mit hohem
+              Transformationsdruck.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section id="kontakt" class="contact" data-animate>
+        <div class="section-inner">
+          <div class="section-label">Kontakt</div>
+          <h2>Gespr&auml;ch vereinbaren - Future Impact kennenlernen.</h2>
+          <div class="contact-grid">
+            <div class="contact-card">
+              <p><strong>Ansprechpartner:</strong> Tilo H&ouml;de, Gesch&auml;ftsf&uuml;hrer</p>
+              <p><strong>Standort:</strong> Leipzig, Deutschland</p>
+              <div class="contact-links">
+                <a href="mailto:t.hoede@gmx.de">t.hoede@gmx.de</a>
+                <a href="tel:+491773381419">+49 177 3381419</a>
+                <a href="https://www.linkedin.com/in/tilo-h%C3%B6de-1a4437" target="_blank" rel="noopener">LinkedIn-Profil</a>
+              </div>
+              <p style="margin-top: 1.5rem;">
+                Lassen Sie uns &uuml;ber Ihre Herausforderungen sprechen: Wir kl&auml;ren Ziele, Kontext und m&ouml;gliche n&auml;chste Schritte in einem fokussierten Sparring.
+              </p>
+            </div>
+            <form id="contact-form" novalidate>
+              <div>
+                <label for="name">Name*</label>
+                <input id="name" name="name" type="text" autocomplete="name" required />
+              </div>
+              <div>
+                <label for="company">Unternehmen*</label>
+                <input id="company" name="company" type="text" autocomplete="organization" required />
+              </div>
+              <div>
+                <label for="email">E-Mail*</label>
+                <input id="email" name="email" type="email" autocomplete="email" required />
+              </div>
+              <div>
+                <label for="message">Ihr Anliegen*</label>
+                <textarea id="message" name="message" required></textarea>
+              </div>
+              <div>
+                <label for="date">Wunschtermin (optional)</label>
+                <input id="date" name="date" type="date" />
+              </div>
+              <div class="honeypot">
+                <label for="website">Leer lassen</label>
+                <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
+              </div>
+              <button class="btn" type="submit">Nachricht senden</button>
+              <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+        <footer>
+      <div class="footer-inner">
+        <div>&copy; <span id="year"></span> Future Impact GmbH &middot; Leipzig</div>
+        <div class="footer-links">
+          <a href="mailto:t.hoede@gmx.de">Kontakt</a>
+          <a href="impressum.html">Impressum</a>
+          <a href="datenschutz.html">Datenschutz</a>
+        </div>
+        <p>
+          Future Impact - KI Beratung Mittelstand &middot; AI Readiness Check &middot; KI Strategie &middot; Change Management KI &middot; Transformationsbegleitung &middot; Leipzig AI Consultant &middot; BPMN Prozessmanagement &middot; C-Level Sparring.
+        </p>
+      </div>
+    </footer>
+    <script>
+      (function () {
+        const navigation = document.querySelector(".nav-links");
+        const toggleButton = document.querySelector(".nav-toggle");
+
+        const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        if (toggleButton && navigation) {
+          toggleButton.addEventListener("click", function () {
+            const isOpen = navigation.dataset.open === "true";
+            navigation.dataset.open = String(!isOpen);
+            toggleButton.setAttribute("aria-expanded", String(!isOpen));
+          });
+
+          navigation.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function () {
+              if (window.innerWidth < 980) {
+                navigation.dataset.open = "false";
+                toggleButton.setAttribute("aria-expanded", "false");
+              }
+            });
+          });
+        }
+
+        if (!prefersReducedMotion && "IntersectionObserver" in window) {
+          const observer = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("revealed");
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.2 }
+          );
+
+          document.querySelectorAll("[data-animate]").forEach(function (element) {
+            element.classList.add("reveal");
+            observer.observe(element);
+          });
+        }
+
+        const counters = document.querySelectorAll("[data-counter]");
+        if (counters.length && !prefersReducedMotion) {
+          const counterObserver = new IntersectionObserver(
+            function (entries, obs) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  const el = entry.target;
+                  const target = parseInt(el.dataset.counter, 10);
+                  const suffix = el.dataset.suffix || "";
+                  const duration = 1500;
+                  var start = null;
+                  var previous = 0;
+                  const step = function (timestamp) {
+                    if (!start) start = timestamp;
+                    const progress = Math.min((timestamp - start) / duration, 1);
+                    const value = Math.floor(progress * target);
+                    if (value !== previous) {
+                      el.textContent = value + suffix;
+                      previous = value;
+                    }
+                    if (progress < 1) {
+                      window.requestAnimationFrame(step);
+                    } else {
+                      el.textContent = target + suffix;
+                    }
+                  };
+                  window.requestAnimationFrame(step);
+                  obs.unobserve(el);
+                }
+              });
+            },
+            { threshold: 0.5 }
+          );
+          counters.forEach(function (counter) {
+            counterObserver.observe(counter);
+          });
+        } else {
+          counters.forEach(function (counter) {
+            counter.textContent = counter.dataset.counter + (counter.dataset.suffix || "");
+          });
+        }
+
+        const form = document.getElementById("contact-form");
+        const feedback = document.getElementById("form-feedback");
+
+        if (form && feedback) {
+          form.addEventListener("submit", function (event) {
+            event.preventDefault();
+            feedback.dataset.state = "";
+
+            if (form.website.value) {
+              feedback.textContent = "";
+              return;
+            }
+
+            if (!form.checkValidity()) {
+              feedback.dataset.state = "error";
+              feedback.textContent = "Bitte f\u00fcllen Sie alle Pflichtfelder korrekt aus.";
+              form.reportValidity();
+              return;
+            }
+
+            feedback.dataset.state = "success";
+            feedback.textContent = "Vielen Dank f\u00fcr Ihre Nachricht! Wir melden uns zeitnah.";
+            form.reset();
+          });
+        }
+
+        const yearEl = document.getElementById("year");
+        if (yearEl) {
+          yearEl.textContent = new Date().getFullYear();
+        }
+      })();
+    </script>
+    <style>
+      .reveal {
+        opacity: 0;
+        transform: translateY(40px);
+        transition: opacity 320ms ease, transform 320ms ease;
+      }
+
+      .reveal.revealed {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .reveal {
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      }
+    </style>
+  </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
